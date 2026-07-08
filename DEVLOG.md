@@ -1,5 +1,21 @@
 # Development Log
 
+## 2026-07-08 — Added unordered (bullet) list support
+
+### Summary
+Replaced the duplicate ordered-list button in the floating dock with an unordered (bullet) list button. The dock previously had two identical ordered list buttons — one was clearly meant to be a bullet list. Added the `bullet` case to the `applyFormat` switch, toggling Trix's built-in `bullet` attribute.
+
+### Files Modified
+| File | Change |
+|------|--------|
+| `app/views/home/_floating_dock.html.erb` | Replaced second `ordered_list` button with a `bullet` list button (new SVG icon, title "Bullet List", `data-format-type="bullet"`) |
+| `app/javascript/controllers/notes_controller.js` | Added `case "bullet"` to `applyFormat` switch — toggles Trix's built-in `bullet` attribute |
+
+### Known Issues / Follow-up
+- Trix's `bullet` attribute behaves like `number`: Enter continues the list, Backspace on empty removes bullet formatting.
+
+---
+
 ## 2026-06-17 — Heading button replaced with ordered list; fixed code/list visibility
 
 ### Summary
