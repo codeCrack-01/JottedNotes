@@ -180,8 +180,11 @@ export default class extends Controller {
       case "bold":
         editor.attributeIsActive("bold") ? editor.deactivateAttribute("bold") : editor.activateAttribute("bold")
         break
-      case "number":
-        editor.attributeIsActive("number") ? editor.deactivateAttribute("number") : editor.activateAttribute("number")
+      case "ordered_list":
+        editor.attributeIsActive("ordered_list") ? editor.deactivateAttribute("ordered_list") : editor.activateAttribute("ordered_list")
+        break
+      case "bullet":
+        editor.attributeIsActive("bullet") ? editor.deactivateAttribute("bullet") : editor.activateAttribute("bullet")
         break
       case "code":
         editor.attributeIsActive("code") ? editor.deactivateAttribute("code") : editor.activateAttribute("code")
